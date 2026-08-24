@@ -1,6 +1,6 @@
 # Portfólio — Mateus Alves Viegas
 
-[https://mateusviegascode.github.io/meu-portifolio/]
+https://mateusviegascode.github.io/meu-portifolio/
 
 ## Sobre
 
