@@ -17,7 +17,7 @@ escopo técnico.
 · HTML5/CSS3 · Git/GitHub · Linux
 
 **Contato:** [mateus.alves.viegas@gmail.com](mailto:mateus.alves.viegas@gmail.com) ·
-[github.com/MateusViegas](https://github.com/MateusViegas) ·
+[github.com/MateusViegasCode](https://github.com/MateusViegasCode) ·
 [linkedin.com/in/mateus-alves-viegas](https://linkedin.com/in/mateus-alves-viegas)
 
 > Currículo completo, experiências e formação detalhados no site. O PDF para
